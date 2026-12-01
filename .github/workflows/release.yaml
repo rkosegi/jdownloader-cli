@@ -26,4 +26,4 @@ jobs:
   release:
     permissions:
       contents: write
-    uses: rkosegi/github-workflows/.github/workflows/go-release.yaml@9c2fa7903f12c13f9d0d391583de72f671bc8d9a # v0.0.13
+    uses: rkosegi/github-workflows/.github/workflows/go-release.yaml@141a2c2103f4a57b28d112efdb8d55494222763c # v0.0.16
